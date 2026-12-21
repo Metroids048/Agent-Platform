@@ -1,4 +1,6 @@
-# Agent Platform
+# 智能体平台原型
+
+[原型入口](prototype/) · [角色与页面](prototype/docs/PAGES.md) · [本地运行说明](prototype/README.md)
 
 一个可在本地试用的 Agent 平台交互原型，覆盖运营、开发与用户对话三个视角。适合评审智能体从创建、配置、审核到上架的产品流程。仓库中的可运行展示入口位于 `prototype/`。
 
